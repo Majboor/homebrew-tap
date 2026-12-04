@@ -7,7 +7,7 @@ cask "logicpacks" do
   desc "LogicPacks spaces, packs, invites and keys, plus menu-bar notes (formerly Cherry)"
   homepage "https://cherry.waleeds.world/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "LogicPacks.app"
 
