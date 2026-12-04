@@ -1,6 +1,6 @@
 cask "logicpacks" do
-  version "2.0.1"
-  sha256 "c2e83ae94b256d9aa74c934e6c989e1bd9d43bffc0820f4634f24f159b8d08a9"
+  version "2.0.2"
+  sha256 "a9c449011d756e2b3914335d320cdbebf10bf95abfa7d85add57bf3b47945fc9"
 
   url "https://github.com/Majboor/cherry-note-taker/releases/download/v#{version}/LogicPacks-#{version}.dmg"
   name "LogicPacks"
